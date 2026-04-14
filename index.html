@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Word Scramble Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game-box">
+    <h1>Word Scramble Game</h1>
+    <p class="tip">Try to guess the word!</p>
+
+    <div id="scrambledWord" class="word"></div>
+
+    <label for="guessInput"></label><input type="text" id="guessInput" placeholder="Enter your answer">
+
+    <div class="button-row">
+        <button onclick="checkAnswer()">Check Answer</button>
+        <button onclick="newWord()">New Word</button>
+    </div>
+
+    <p id="result"></p>
+    <p id="counter">Wrong attempts: <span id="wrongCountDisplay">0</span>/2/5</p>
+    <img id="wordImage" src="" alt="Correct word image">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
